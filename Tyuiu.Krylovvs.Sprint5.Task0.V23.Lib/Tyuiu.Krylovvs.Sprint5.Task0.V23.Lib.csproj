@@ -10,12 +10,6 @@
     <ProjectReference Include="..\tyuiu.cources.programming.interfaces.dll\tyuiu.cources.programming.interfaces.dll.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Reference Include="tyuiu.cources.programming.interfaces">
-      <HintPath>tyuiu.cources.programming.interfaces.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-
 
 
 </Project>
