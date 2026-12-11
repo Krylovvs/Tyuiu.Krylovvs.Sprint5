@@ -7,8 +7,8 @@ string Res = Examp.SaveToFileTextData(-5,5);
 Dictionary<string, string> PlaceHolders = new Dictionary<string, string>
 {
     {"{{THEME_PLACEHOLD}}","Класс File"},
-    {"{{QUEST_NUM}}","0"},
-    {"{{VAR_NUM}}","23"},
+    {"{{QUEST_NUM}}","1"},
+    {"{{VAR_NUM}}","5"},
     {"{{CONDITIONS}}","Дано выражение, вычислить его значение при x = [-5;5]," +
     "результат сохранить в текстовый файл OutPutFileTask1.txt и вывести на консоль." +
     "Округлить до трёх знаков после запятой."},
